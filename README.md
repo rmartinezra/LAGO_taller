@@ -92,13 +92,13 @@ docker exec -it arti_container bash
 Convert binary outputs to ROOT/ASCII or ARTI-compatible formats, depending on your configuration.
 
   ```bash
-  ./run_0001.sh
+  for i in DAT??????.bz2; do j=$(echo $i | sed -e 's/.bz2//'); u=$(echo $j | sed -e 's/DAT//'); bzip2 -d -k $i; echo $j | ../../../arti/analysis/lagocrkread | ../../../arti/analysis/analysis -p -v $u; rm $j; done
   ```
 
 
 ## 7. Decompress results (if gzipped)
 ```bash
-gunzip output_file.gz
+bzip2 -d output_file
 ```
 
 ## 8. Analyze results
