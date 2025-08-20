@@ -95,8 +95,9 @@ Convert binary outputs to ROOT/ASCII or ARTI-compatible formats, depending on yo
   for i in DAT??????.bz2; do j=$(echo $i | sed -e 's/.bz2//'); u=$(echo $j | sed -e 's/DAT//'); bzip2 -d -k $i; echo $j | ../../../arti/analysis/lagocrkread | ../../../arti/analysis/analysis -p -v $u; rm $j; done
   ```
 ## 7new step
+  ```bash
 bzcat *sec.bz2 | ../../../arti/analysis/showers -a 10 -d 10 -c 956. -n 1 1 -v salida
-
+  ```
 
 ## 8. Decompress results 
 ```bash
