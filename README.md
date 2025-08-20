@@ -47,3 +47,55 @@ The provided Python scripts allow you to analyze and visualize the ARTI outputs:
 python3 EAS3d.py   # 3D visualization of showers
 python3 EASsec.py  # Process secondary particle data
 python3 EAStime.py # Analyze time distribution
+
+
+## 1. Pipeline 
+
+## 🚀 General Workflow with ARTI (Docker + CORSIKA)
+
+This is the recommended workflow to run and analyze simulations using **ARTI** inside Docker.
+
+## 1. Run the container (first time only)
+```bash
+docker run -dit --name arti_container arti_image
+```
+Creates the container from the ARTI image.
+
+## 2. Start the container (next times)
+```bash
+docker start arti_container
+```
+
+## 3. Access the container
+```bash
+docker exec -it arti_container bash
+```
+
+## 4. Run ARTI inside the container
+- Quick test simulations:
+  ```bash
+  arti rain
+  ```
+- Full simulation batches:
+  ```bash
+  arti do_sims
+  ```
+
+## 5. For `do_sims`
+- Go to the CORSIKA working directory.
+- Run the generated `.sh` scripts:
+  ```bash
+  ./run_0001.sh
+  ```
+
+## 6. Extract data from CORSIKA binary outputs
+Convert binary outputs to ROOT/ASCII or ARTI-compatible formats, depending on your configuration.
+
+## 7. Decompress results (if gzipped)
+```bash
+gunzip output_file.gz
+```
+
+## 8. Analyze results
+Use Python scripts, Jupyter notebooks, or ARTI tools to process the outputs.
+
