@@ -71,14 +71,14 @@ docker start arti_container
 docker exec -it arti_container bash
 ```
 
-## 4. Run ARTI inside the container
-- Quick test simulations:
+## 4. Run ARTI inside the container, /opt/arti/sims folder
+- One primary simulations:
   ```bash
-  arti rain
+  ./rain.pl -r ../../corsika/run/ -v 78010 -h QGSIII -f fluka -s bga -m 1E5 -p 1 -q 0
   ```
 - Full simulation batches:
   ```bash
-  arti do_sims
+  ./do_sims.sh -w ../../corsika/run/ -p pruebacampinas -v 78010 -h QGSIII -f fluka -u username -t 15 -s bga
   ```
 
 ## 5. For `do_sims`
@@ -90,6 +90,11 @@ docker exec -it arti_container bash
 
 ## 6. Extract data from CORSIKA binary outputs
 Convert binary outputs to ROOT/ASCII or ARTI-compatible formats, depending on your configuration.
+
+  ```bash
+  ./run_0001.sh
+  ```
+
 
 ## 7. Decompress results (if gzipped)
 ```bash
