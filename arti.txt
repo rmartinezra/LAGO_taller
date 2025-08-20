@@ -1,25 +1,29 @@
-# Step 6: Pull the ARTI Docker image (download it locally from Docker Hub)
+# Step 1: Pull the ARTI Docker image (download it locally from Docker Hub)
 docker pull rmartinezmaple/arti_lidera:latest
 
-# Step 5: Run a new container, give it a name in arti_name_of_container, mount a local folder to /workspace, and set entrypoint to bash
+# Step 2: Run a new container, give it a name in arti_name_of_container, mount a local folder to /workspace, and set entrypoint to bash
+
 docker run -it --name arti_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/arti_lidera:latest
 
-# Example: Run container named "arti_dev" mounting the folder /home/rafael/proyectos into /workspace
+# EXAMPLE: Run container named "arti_dev" mounting the folder /home/rafael/proyectos into /workspace
+
 docker run -it --name arti_dev -v /home/rafael/proyectos:/workspace --entrypoint bash rmartinezmaple/arti_lidera:latest
 
 
 ########### Simulation of a  monocromatic flux 
 
 
-# Step 7: Navigate to the ARTI simulation directory and run "rain.pl" with parameters cd /opt/arti/sim
+# Step 3: Navigate to the ARTI simulation directory and run "rain.pl" with parameters cd /opt/arti/sim and in the folder do:
+
 ./rain.pl -r ../../corsika/run/ -v 78010 -h QGSIII -f fluka -s bga -m 1E5 -p 1 -q 0
 
-# Step 8: Inside CORSIKA run folder, decompress all DAT files, analyze them with lagocrkread + analysis, and clean up cd /opt/corsika/run/nameoffoldermono
+# Step 4: Inside CORSIKA run folder, decompress all DAT files, analyze them with lagocrkread + analysis, and clean up cd /opt/corsika/run/nameoffoldermono
 
 for i in DAT??????.bz2; do j=$(echo $i | sed -e 's/.bz2//'); u=$(echo $j | sed -e 's/DAT//'); bzip2 -d -k $i; echo $j | ../../../arti/analysis/lagocrkread | ../../../arti/analysis/analysis -p -v $u; rm $j; done
 
-# Step 9
+# Step 4: Decompress de file of secondary
 
+bzip2 -d #####.sec.bz2
 
 ######################## EAS simulation ###############################
 
