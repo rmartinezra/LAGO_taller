@@ -35,3 +35,38 @@ sudo systemctl enable --now docker
 
 # Check the installed Docker version
 docker --version
+
+
+################ Some basic docker commands ##############3333
+
+📦 Create & Run Containers
+docker pull <image>                          # Download image from Docker Hub
+docker run -it --name <container> <image>    # Run container interactively
+docker run -dit --name <container> <image>   # Run in detached mode
+
+▶️ Manage Containers
+docker ps                                    # List running containers
+docker ps -a                                 # List all containers
+docker start <id|name>                       # Start container
+docker stop <id|name>                        # Stop container
+docker restart <id|name>                     # Restart container
+docker rm <id|name>                          # Remove container
+docker container prune                       # Remove all stopped containers
+
+🛠️ Interact with Containers
+docker exec -it <id|name> bash               # Open Bash shell
+docker exec -it <id|name> <command>          # Run command inside container
+docker attach <id|name>                      # Attach to container
+
+📂 Copy Files
+docker cp file.txt <id|name>:/path           # Host → Container
+docker cp <id|name>:/path/file.txt .         # Container → Host
+
+🔍 Images
+docker images                                # List local images
+docker rmi <id|name>                         # Remove image
+docker image prune                           # Remove unused images
+
+🧹 Clean System
+docker system prune -a                       # Remove containers, images, networks
+
