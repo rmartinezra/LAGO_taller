@@ -51,7 +51,7 @@ python3 EAStime.py # Analyze time distribution
 
 ## Pipeline
 
-## 🚀 General Workflow with ARTI (Docker + CORSIKA)
+## 🚀 General Workflow with ARTI 
 
 This is the recommended workflow to run and analyze simulations using **ARTI** inside Docker.
 
@@ -101,6 +101,4 @@ Convert binary outputs to ROOT/ASCII or ARTI-compatible formats, depending on yo
 bzip2 -d output_file
 ```
 
-## 8. Analyze results
-Use Python scripts, Jupyter notebooks, or ARTI tools to process the outputs.
 
