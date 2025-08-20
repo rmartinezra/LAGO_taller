@@ -96,7 +96,7 @@ Convert binary outputs to ROOT/ASCII or ARTI-compatible formats, depending on yo
   ```
 
 
-## 7. Decompress results (if gzipped)
+## 7. Decompress results 
 ```bash
 bzip2 -d output_file
 ```
