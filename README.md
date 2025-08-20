@@ -4,7 +4,7 @@ This repository contains the material used in the **LAGO Workshop**, focused on 
 
 ---
 
-## 📂 Repository Structure
+### 📂 Repository Structure
 
 - **arti.txt**  
   Step-by-step instructions for running ARTI simulations.
@@ -29,27 +29,27 @@ This repository contains the material used in the **LAGO Workshop**, focused on 
 
 ---
 
-## 🚀 Getting Started
+### 🚀 Getting Started
 
-### 1. Install Docker
+#### 1. Install Docker
 Follow the instructions in [`docker_install.txt`](docker_install.txt) to install Docker and configure your environment.
 
-### 2. Run ARTI in a container
+#### 2. Run ARTI in a container
 Use the guide in [`arti.txt`](arti.txt) to:
 - Pull the ARTI container.
 - Mount a local folder for input/output.
 - Run simulations of cosmic-ray showers.
 
-### 3. Process Simulation Data
+#### 3. Process Simulation Data
 The provided Python scripts allow you to analyze and visualize the ARTI outputs:
 
 ```bash
 python3 EAS3d.py   # 3D visualization of showers
 python3 EASsec.py  # Process secondary particle data
 python3 EAStime.py # Analyze time distribution
+```
 
-
-## 1. Pipeline 
+## Pipeline
 
 ## 🚀 General Workflow with ARTI (Docker + CORSIKA)
 
