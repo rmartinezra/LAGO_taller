@@ -123,10 +123,7 @@ done
 ```bash
 docker pull rmartinezmaple/meiga_lidera:1.0
 ```
-## 2. run and mount it in a local folder
-```bash
-docker run -it --name meiga_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/meiga_lidera:1.0
-```
+
 ## 2. run and mount it in a local folder
 ```bash
 docker run -it --name meiga_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/meiga_lidera:1.0
