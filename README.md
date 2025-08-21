@@ -49,7 +49,7 @@ python3 EASsec.py  # Process secondary particle data
 python3 EAStime.py # Analyze time distribution
 ```
 
-## Pipeline
+# Pipeline ARTI
 
 ## 🚀 General Workflow with ARTI 
 
@@ -116,5 +116,27 @@ done
 ~    
 ```
 
+# Pipeline MEIGA
 
+## 1. Pull MEIGA
+
+docker pull rmartinezmaple/meiga_lidera:1.0
+
+## 2. run and mount it in a local folder
+
+docker run -it --name meiga_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/meiga_lidera:1.0
+
+## 2. run and mount it in a local folder
+
+docker run -it --name meiga_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/meiga_lidera:1.0
+
+## 3. go to /opt/meiga/build/Applications/G4WCDsimulator
+
+./G4WCDSimulator -c G4WCDSimulator.json
+
+## 4. decompress de output with gunzip
+
+gunzip output.json.gz
+
+## scrips of analysis /opt/meiga/src/Analysis copy in your local system for see the plots
 
