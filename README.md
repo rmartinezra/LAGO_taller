@@ -120,25 +120,25 @@ done
 # Pipeline MEIGA
 
 ## 1. Pull MEIGA
-
+```bash
 docker pull rmartinezmaple/meiga_lidera:1.0
-
+```
 ## 2. run and mount it in a local folder
-
+```bash
 docker run -it --name meiga_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/meiga_lidera:1.0
-
+```
 ## 2. run and mount it in a local folder
-
+```bash
 docker run -it --name meiga_name_of_container -v /local/path:/workspace --entrypoint bash rmartinezmaple/meiga_lidera:1.0
-
+```
 ## 3. go to /opt/meiga/build/Applications/G4WCDsimulator
-
+```bash
 ./G4WCDSimulator -c G4WCDSimulator.json
-
+```
 ## 4. decompress de output with gunzip
-
+```bash
 gunzip output.json.gz
-
-## scrips of analysis /opt/meiga/src/Analysis copy in your local system for see the plots
+```
+ scrips of analysis /opt/meiga/src/Analysis copy in your local system for see the plots
 
 
