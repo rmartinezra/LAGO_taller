@@ -47,6 +47,7 @@ The provided Python scripts allow you to analyze and visualize the ARTI outputs:
 python3 EAS3d.py   # 3D visualization of showers
 python3 EASsec.py  # Process secondary particle data
 python3 EAStime.py # Analyze time distribution
+python3 EASall.py  # 
 ```
 
 # Pipeline ARTI
@@ -139,4 +140,5 @@ docker run -it --name meiga_name_of_container -v /local/path:/workspace --entryp
 gunzip output.json.gz
 
 ## scrips of analysis /opt/meiga/src/Analysis copy in your local system for see the plots
+
 
