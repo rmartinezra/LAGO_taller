@@ -105,3 +105,16 @@ bzip2 -d output_file
 ```
 
 
+## for check the bin files
+
+#!/bin/bash
+```bash
+for file in DAT*.lst.bz2; do
+  echo -n "$file: "
+  bzcat "$file" | tail -n 1
+done
+~    
+```
+
+
+
