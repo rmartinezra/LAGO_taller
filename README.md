@@ -72,7 +72,7 @@ docker start arti_container
 docker exec -it arti_container bash
 ```
 
-## 4. Run ARTI inside the container, /opt/arti/sims folder
+## 4. Run ARTI inside the container, go to  /opt/arti/sims folder
 - One primary simulations:
   ```bash
   ./rain.pl -r ../../corsika/run/ -v 78010 -h QGSIII -f fluka -s bga -m 1E5 -p 1 -q 0
